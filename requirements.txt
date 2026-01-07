@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+scikit-learn
+pandas
+numpy
+tqdm
+fastapi
+uvicorn
+
+spotipy
+python-dotenv

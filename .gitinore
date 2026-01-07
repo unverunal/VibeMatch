@@ -1,0 +1,32 @@
+# 🔐 Environment variables
+.env
+
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# 🤗 HuggingFace cache
+.cache/
+.cache/huggingface/
+.huggingface/
+
+# 🧠 Trained models (ignore only large weights)
+models/**/pytorch_model.bin
+models/**/optimizer.pt
+models/**/scheduler.pt
+checkpoints/
+
+# 📝 Logs
+*.log
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 🌐 Frontend
+node_modules/
+dist/
